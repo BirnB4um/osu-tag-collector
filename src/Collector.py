@@ -35,7 +35,7 @@ class Collector:
         self.last_api_connection_time = 0
         self.done = False
         
-        self.data_folder = Path("/opt/osu_scraper/data")
+        self.data_folder = Path("/opt/osu_tag_collector/data")
         
         self.logger = get_logger("Collector", str(self.data_folder/"log"))
         
