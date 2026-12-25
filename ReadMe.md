@@ -1,0 +1,6 @@
+
+add .env containing the following:  
+```
+CLIENT_ID=...
+CLIENT_SECRET=...
+```

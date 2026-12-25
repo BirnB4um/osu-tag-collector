@@ -1,0 +1,17 @@
+
+
+services:
+
+  osu_scraper:
+    build: .
+    container_name: osu_scraper
+    image: osu_scraper
+    restart: unless-stopped
+
+    volumes:
+      - ./data/:/opt/osu_scraper/data/
+
+      # - ./src/:/opt/osu_scraper/src/ # for DEV
+
+    env_file:
+      - .env
